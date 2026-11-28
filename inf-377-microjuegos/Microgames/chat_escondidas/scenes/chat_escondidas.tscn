@@ -1,9 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/chat_escondidas/scripts/chat_escondidas.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/chat_escondidas/assets/sala.png" id="sala"]
-[ext_resource type="Texture2D" path="res://Microgames/chat_escondidas/assets/profe_espalda_0.png" id="profe"]
-[ext_resource type="Texture2D" path="res://Microgames/chat_escondidas/assets/manos.png" id="manos"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="sala"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/teacher.svg" id="profe"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 26
@@ -54,6 +54,7 @@ corner_radius_top_right = 2
 corner_radius_bottom_right = 12
 corner_radius_bottom_left = 12
 
+
 [node name="ChatEscondidas" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -64,6 +65,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -152,11 +154,6 @@ layout_mode = 2
 label_settings = SubResource("LS_chat")
 autowrap_mode = 3
 
-[node name="Manos" type="Sprite2D" parent="Celular"]
-texture_filter = 1
-position = Vector2(180, 300)
-scale = Vector2(6, 6)
-texture = ExtResource("manos")
 
 [node name="Mensaje" type="Label" parent="."]
 layout_mode = 1
@@ -187,3 +184,4 @@ offset_bottom = 20.0
 grow_horizontal = 2
 mouse_filter = 2
 show_percentage = false
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]

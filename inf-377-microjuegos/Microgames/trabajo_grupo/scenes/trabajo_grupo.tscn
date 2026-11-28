@@ -1,7 +1,8 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/trabajo_grupo/scripts/trabajo_grupo.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/trabajo_grupo/assets/mesa.png" id="mesa"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="mesa"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 28
@@ -41,6 +42,7 @@ bg_color = Color(0.9, 0.87, 0.83, 1)
 corner_radius_bottom_right = 14
 corner_radius_bottom_left = 14
 
+
 [node name="TrabajoGrupo" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -51,6 +53,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -150,3 +153,4 @@ offset_bottom = 20.0
 grow_horizontal = 2
 mouse_filter = 2
 show_percentage = false
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]

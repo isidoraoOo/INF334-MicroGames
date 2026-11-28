@@ -1,8 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/firma_lista/scripts/firma_lista.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/firma_lista/assets/mesa.png" id="mesa"]
-[ext_resource type="Texture2D" path="res://Microgames/firma_lista/assets/mano.png" id="mano"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="mesa"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/pencil.svg" id="mano"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 30
@@ -44,6 +45,7 @@ shadow_color = Color(0, 0, 0, 0.3)
 shadow_size = 6
 shadow_offset = Vector2(6, 8)
 
+
 [node name="FirmaLista" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -54,6 +56,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -99,7 +102,7 @@ theme_override_constants/separation = 0
 [node name="Mano" type="Sprite2D" parent="Hoja"]
 texture_filter = 1
 position = Vector2(580, 150)
-scale = Vector2(4, 4)
+scale = Vector2(2, 2)
 texture = ExtResource("mano")
 
 [node name="Mensaje" type="Label" parent="."]
@@ -139,3 +142,4 @@ offset_bottom = 20.0
 grow_horizontal = 2
 mouse_filter = 2
 show_percentage = false
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]

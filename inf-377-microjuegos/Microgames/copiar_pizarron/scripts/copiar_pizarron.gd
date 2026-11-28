@@ -2,9 +2,8 @@ extends Control
 ## Copiar el pizarrón: el profesor escribe una palabra y la borra al poco rato. Hay que
 ## tipearla en el teclado antes de que la borre. Se puede perder una palabra; con dos, se pierde.
 
-const A := "res://Microgames/copiar_pizarron/assets/"
-const TEX_ESPALDA := [preload(A + "profe_espalda_0.png"), preload(A + "profe_espalda_1.png")]
-const TEX_FRENTE := preload(A + "profe_frente_0.png")
+const TEX_ESPALDA := [preload("res://Core/assets/classroom/teacher_back.svg"), preload("res://Core/assets/classroom/teacher_back.svg")]
+const TEX_FRENTE := preload("res://Core/assets/classroom/teacher.svg")
 # Sin tildes ni ñ, para que funcione igual en cualquier teclado
 const CORTAS := ["RAMO", "NOTA", "SALA", "BECA", "QUIZ", "PASE", "LAB", "TAREA", "CLASE", "PROFE", "LIBRO", "MALLA", "SIGLA", "MICRO", "TESIS"]
 const LARGAS := ["CAMPUS", "CASINO", "EXAMEN", "APUNTE", "PRUEBA", "CONTROL", "INFORME", "CREDITO", "CERTAMEN", "AYUDANTIA", "FOTOCOPIA", "BIBLIOTECA"]

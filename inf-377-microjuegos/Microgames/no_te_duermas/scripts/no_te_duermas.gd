@@ -3,9 +3,8 @@ extends Control
 ## mantenerlos abiertos hasta que termine la clase. El profesor se da vuelta cada cierto
 ## rato: si te ve con los ojos casi cerrados, te pilla. Si se cierran del todo, te dormiste.
 
-const A := "res://Microgames/no_te_duermas/assets/"
-const TEX_ESPALDA := [preload(A + "profe_espalda_0.png"), preload(A + "profe_espalda_1.png")]
-const TEX_FRENTE := [preload(A + "profe_frente_0.png"), preload(A + "profe_frente_1.png")]
+const TEX_ESPALDA := [preload("res://Core/assets/classroom/teacher_back.svg"), preload("res://Core/assets/classroom/teacher_back.svg")]
+const TEX_FRENTE := [preload("res://Core/assets/classroom/teacher_back.svg"), preload("res://Core/assets/classroom/teacher_back.svg")]
 
 const DURACION := 8.0        # segundos que dura la clase
 const ABRIR := 0.15          # cuánto se abren los ojos con cada ESPACIO

@@ -3,10 +3,10 @@ extends Control
 ## Se toma el cargador con un clic y sigue al mouse: hay que llevarlo hasta el enchufe pasando
 ## entre las filas de pupitres. Si toca un pupitre, el cable se enreda y vuelve al inicio.
 
-const A := "res://Microgames/cargar_celular/assets/"
-const TEX_PUPITRE := preload(A + "pupitre.png")
-const TEX_CARGANDO := preload(A + "celular_cargando.png")
-const TEX_APAGADO := preload(A + "celular_apagado.png")
+const A := "res://Core/assets/classroom/"
+const TEX_PUPITRE := preload(A + "desk.svg")
+const TEX_CARGANDO := preload(A + "phone_charging.svg")
+const TEX_APAGADO := preload(A + "phone_off.svg")
 const INICIO := Vector2(150, 328)        # donde descansa el cargador, junto al celular
 const CELULAR := Vector2(76, 328)
 const ENCHUFE := Vector2(1090, 328)      # enchufe de la pared derecha

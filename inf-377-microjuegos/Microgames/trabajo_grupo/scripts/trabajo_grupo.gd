@@ -3,19 +3,19 @@ extends Control
 ## la introducción") y hay que hacer clic en ellos para anotarlas; el resto son memes y
 ## mensajes que no aportan, y hay que ignorarlos. Gana al anotar todas las tareas pedidas.
 
-const A := "res://Microgames/trabajo_grupo/assets/"
-# Stickers de memes (para quitar uno, basta borrar su línea)
+const A := "res://Core/assets/classroom/"
+# Stickers escolares de los paquetes gratuitos (sustituyen los memes/imagenes anteriores).
 const MEMES := [
-	preload(A + "meme_bonk.png"),
-	preload(A + "meme_trollface.png"),
-	preload(A + "meme_awesome.png"),
-	preload(A + "meme_moai.png"),
-	preload(A + "meme_doge.png"),
-	preload(A + "meme_nyan.png"),
-	preload(A + "meme_deal_with_it.png"),
-	preload(A + "meme_poker_face.png"),
-	preload(A + "meme_stonks.png"),
-	preload(A + "meme_banana.png"),
+	preload(A + "book.svg"),
+	preload(A + "pencil.svg"),
+	preload(A + "keyboard.svg"),
+	preload(A + "mouse.svg"),
+	preload(A + "backpack.svg"),
+	preload(A + "eraser.svg"),
+	preload(A + "calculator.svg"),
+	preload(A + "clipboard.svg"),
+	preload(A + "notebook.svg"),
+	preload(A + "projector.svg"),
 ]
 const TAREAS := ["Yo hago la introducción", "Yo armo el PPT", "Yo escribo las conclusiones", "Yo hago los gráficos",
 	"Yo reviso la ortografía", "Yo subo el informe", "Yo hago el marco teórico", "Yo imprimo el informe",

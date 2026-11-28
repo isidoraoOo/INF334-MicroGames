@@ -1,8 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/no_te_duermas/scripts/no_te_duermas.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/no_te_duermas/assets/sala.png" id="sala"]
-[ext_resource type="Texture2D" path="res://Microgames/no_te_duermas/assets/profe_espalda_0.png" id="profe"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="sala"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/teacher.svg" id="profe"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 32
@@ -37,6 +38,7 @@ border_color = Color(0, 0, 0, 1)
 [sub_resource type="StyleBoxFlat" id="SB_fill"]
 bg_color = Color(1, 1, 1, 1)
 
+
 [node name="NoTeDuermas" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -47,6 +49,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -185,3 +188,4 @@ offset_bottom = 20.0
 grow_horizontal = 2
 mouse_filter = 2
 show_percentage = false
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]
