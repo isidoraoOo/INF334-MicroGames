@@ -7,9 +7,9 @@ var ended := false
 var velocidad: float = 450.0
 var direccion: Vector2 = Vector2(1, 1).normalized()
 var move := false
-# Parte sólida del botón dentro de boton.png (sin el borde transparente), en píxeles de la textura.
+# Parte sólida del botón dentro de sprite de portapapeles de 32 × 32 píxeles.
 # La hitbox de Area2D/CollisionShape2D usa este tamaño + 8% de margen para que sea fácil de cliquear.
-const BOTON_VISIBLE := Vector2(1427, 303)
+const BOTON_VISIBLE := Vector2(32, 32)
 
 @onready var timer: Timer = $Timer
 @onready var label: Label = $Timer/Label

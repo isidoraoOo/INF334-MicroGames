@@ -1,7 +1,8 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/proyector/scripts/proyector.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/proyector/assets/escritorio.png" id="fondo"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="fondo"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 26
@@ -24,6 +25,7 @@ font_color = Color(1, 0.85, 0.2, 1)
 outline_size = 12
 outline_color = Color(0, 0, 0, 1)
 
+
 [node name="Proyector" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -34,6 +36,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -112,3 +115,4 @@ offset_bottom = 20.0
 grow_horizontal = 2
 mouse_filter = 2
 show_percentage = false
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]

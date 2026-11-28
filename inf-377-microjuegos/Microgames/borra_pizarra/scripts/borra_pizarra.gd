@@ -12,9 +12,9 @@ const DUREZA_PERMANENTE := 3.0               # el permanente necesita ~3 veces m
 const NEGRO_PERMANENTE := Color("#0b0b10")
 const META := 0.95                           # porcentaje limpio para ganar
 const ESCRITURAS := [
-	preload("res://Microgames/borra_pizarra/assets/escritura_0.png"),
-	preload("res://Microgames/borra_pizarra/assets/escritura_1.png"),
-	preload("res://Microgames/borra_pizarra/assets/escritura_2.png"),
+	preload("res://Core/assets/classroom/escritura_0.svg"),
+	preload("res://Core/assets/classroom/escritura_1.svg"),
+	preload("res://Core/assets/classroom/escritura_2.svg"),
 ]
 
 @onready var tinta_rect: TextureRect = $Tinta

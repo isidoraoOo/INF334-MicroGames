@@ -3,9 +3,8 @@ extends Control
 ## mantiene ESPACIO el celular sube y se escribe; al soltarlo se esconde bajo la mesa. El
 ## profesor avisa con un "!" y se da vuelta: si te ve con el celular arriba, te lo quita.
 
-const A := "res://Microgames/chat_escondidas/assets/"
-const TEX_ESPALDA := [preload(A + "profe_espalda_0.png"), preload(A + "profe_espalda_1.png")]
-const TEX_FRENTE := [preload(A + "profe_frente_0.png"), preload(A + "profe_frente_1.png")]
+const TEX_ESPALDA := [preload("res://Core/assets/classroom/teacher_back.svg"), preload("res://Core/assets/classroom/teacher_back.svg")]
+const TEX_FRENTE := [preload("res://Core/assets/classroom/teacher_back.svg"), preload("res://Core/assets/classroom/teacher_back.svg")]
 const MENSAJES := [
 	"¿alguien tiene los apuntes de ayer?",
 	"guárdenme puesto en el casino",

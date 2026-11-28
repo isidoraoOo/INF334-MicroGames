@@ -1,8 +1,9 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://Microgames/copiar_pizarron/scripts/copiar_pizarron.gd" id="s"]
-[ext_resource type="Texture2D" path="res://Microgames/copiar_pizarron/assets/sala_pizarron.png" id="sala"]
-[ext_resource type="Texture2D" path="res://Microgames/copiar_pizarron/assets/profe_espalda_0.png" id="profe"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/classroom_bg.svg" id="sala"]
+[ext_resource type="Texture2D" path="res://Core/assets/classroom/teacher.svg" id="profe"]
+[ext_resource type="PackedScene" path="res://Core/scenes/classroom_decor.tscn" id="classroom"]
 
 [sub_resource type="LabelSettings" id="LS_msg"]
 font_size = 30
@@ -33,6 +34,7 @@ bg_color = Color(0.15, 0.3, 0.24, 1)
 [sub_resource type="StyleBoxFlat" id="SB_bar"]
 bg_color = Color(0.91, 0.94, 0.91, 1)
 
+
 [node name="CopiarPizarron" type="Control"]
 layout_mode = 3
 anchors_preset = 15
@@ -43,6 +45,7 @@ grow_vertical = 2
 script = ExtResource("s")
 
 [node name="Fondo" type="TextureRect" parent="."]
+z_index = -10
 texture_filter = 1
 layout_mode = 1
 anchors_preset = 15
@@ -126,3 +129,4 @@ grow_horizontal = 2
 text = "¡Copia lo que escribe el profe antes de que lo borre!"
 label_settings = SubResource("LS_msg")
 horizontal_alignment = 1
+[node name="ClassroomDecor" parent="." instance=ExtResource("classroom")]
